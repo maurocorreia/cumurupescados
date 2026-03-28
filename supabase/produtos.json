@@ -1,0 +1,101 @@
+[
+  {
+    "categoria": "Peixes",
+    "nome": "Salmão",
+    "descricao": "Salmão fresco do Atlântico, rico em ômega-3. Ideal para grelhado, assado ou cru em sashimi.",
+    "preco": 89.90,
+    "quantidade": 12,
+    "disponivel": true,
+    "imagem_url": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "categoria": "Peixes",
+    "nome": "Vermelho",
+    "descricao": "Peixe vermelho fresquinho, carnes firmes e saborosas. Muito apreciado frito ou na brasa com temperos nordestinos.",
+    "preco": 42.00,
+    "quantidade": 8,
+    "disponivel": true,
+    "imagem_url": "https://images.unsplash.com/photo-1519984388953-d2406bc725e1?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "categoria": "Peixes",
+    "nome": "Pescada",
+    "descricao": "Pescada fresca de carnes brancas e macias. Ótima para fritar, assar ou fazer caldos.",
+    "preco": 28.00,
+    "quantidade": 15,
+    "disponivel": true,
+    "imagem_url": "https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "categoria": "Camarão",
+    "nome": "Filé de Camarão",
+    "descricao": "Camarão limpo e sem casca, pronto para temperar e preparar. Ideal para estrogonofe, moqueca e receitas práticas.",
+    "preco": 110.00,
+    "quantidade": 10,
+    "disponivel": true,
+    "imagem_url": "https://images.unsplash.com/photo-1611143669185-af224c5e3252?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "categoria": "Camarão",
+    "nome": "Camarão VG",
+    "descricao": "Camarão tamanho VG (muito grande), fresco e com casca. Perfeito para moqueca, caldeirada ou grelhado.",
+    "preco": 95.00,
+    "quantidade": 14,
+    "disponivel": true,
+    "imagem_url": "https://images.unsplash.com/photo-1607013251379-e6eecfffe234?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "categoria": "Camarão",
+    "nome": "Camarão Maluco",
+    "descricao": "Camarão temperado na hora com pimenta, alho e limão. Só grelhar e servir — a pedida da casa.",
+    "preco": 130.00,
+    "quantidade": 5,
+    "disponivel": true,
+    "imagem_url": "https://images.unsplash.com/photo-1596797038530-2c107229654b?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "categoria": "Frutos do Mar",
+    "nome": "Lagosta",
+    "descricao": "Lagosta fresca do litoral, carnes firmes e saborosas. O item mais premium da casa.",
+    "preco": 189.00,
+    "quantidade": 3,
+    "disponivel": true,
+    "imagem_url": "https://images.unsplash.com/photo-1559847844-5315695dadae?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "categoria": "Frutos do Mar",
+    "nome": "Polvo Inteiro",
+    "descricao": "Polvo fresco do litoral, carnes macias e saborosas. Ótimo cozido, grelhado na brasa ou em salada.",
+    "preco": 78.00,
+    "quantidade": 6,
+    "disponivel": true,
+    "imagem_url": "https://images.unsplash.com/photo-1580822184713-fc5400e7fe10?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "categoria": "Mariscos",
+    "nome": "Caranguejo",
+    "descricao": "Caranguejo fresco do mangue, carnes macias e saborosas. Apreciado cozido no vapor ou temperado.",
+    "preco": 25.00,
+    "quantidade": 10,
+    "disponivel": true,
+    "imagem_url": "https://images.unsplash.com/photo-1578020190125-f4f7c18bc9cb?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "categoria": "Mariscos",
+    "nome": "Lambreta",
+    "descricao": "Lambreta fresca, marisco típico do litoral nordestino. Deliciosa no azeite com alho, coentro e pimenta.",
+    "preco": 22.00,
+    "quantidade": 20,
+    "disponivel": true,
+    "imagem_url": "https://images.unsplash.com/photo-1583608205776-bfd35f0d9f83?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "categoria": "Congelados",
+    "nome": "Iscas de Pescada Branca",
+    "descricao": "Iscas de pescada branca congeladas, limpas e sem espinha. Só temperar e fritar — crocante e saboroso.",
+    "preco": 34.90,
+    "quantidade": 25,
+    "disponivel": true,
+    "imagem_url": "https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=800&q=80"
+  }
+]

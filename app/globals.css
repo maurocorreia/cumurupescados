@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+:root {
+  --ocean-deep: #0c4a6e;
+  --ocean-mid: #0e7490;
+  --ocean-light: #22d3ee;
+  --coral: #f97316;
+  --sand: #fef9f0;
+}
+
+@theme inline {
+  --color-background: var(--sand);
+  --color-foreground: #0f172a;
+  --font-sans: var(--font-geist-sans);
+  --font-bebas: var(--font-bebas);
+}
+
+body {
+  background: var(--sand);
+  color: #0f172a;
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+}
+
+/* Wave divider */
+.wave-divider {
+  width: 100%;
+  overflow: hidden;
+  line-height: 0;
+}
+
+.wave-divider svg {
+  display: block;
+  width: 100%;
+}
+
+/* Card hover effect */
+.produto-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.produto-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px -12px rgba(14, 116, 144, 0.25);
+}
+
+/* Image zoom on hover */
+.produto-card .produto-imagem {
+  transition: transform 0.4s ease;
+}
+
+.produto-card:hover .produto-imagem {
+  transform: scale(1.06);
+}
+
+/* Category pill active */
+.categoria-pill-active {
+  background: linear-gradient(135deg, #0e7490, #0c4a6e);
+}
+
+/* Shimmer for empty state */
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
